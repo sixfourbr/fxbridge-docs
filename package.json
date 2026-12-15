@@ -22,5 +22,13 @@
   "devDependencies": {
     "@redocly/cli": "2.80.0",
     "mint": "4.3.67"
+  },
+  "overrides": {
+    "@mintlify/cli": {
+      "sharp": "^0.35.5"
+    },
+    "@mintlify/package-builder": {
+      "js-yaml": "^4.3.2"
+    }
   }
 }
